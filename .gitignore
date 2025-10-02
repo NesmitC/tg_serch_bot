@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# Environments
+.env
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite3
+
+# API keys
+config.py
+secrets.py
+
+# TGStat API кэш
+cache/
+tgstat_cache/
+
+# NLP модели (если они большие)
+models/bert/
+models/transformers/
+
+# Статика (если есть веб-интерфейс)
+staticfiles/
+mediafiles/
+
+# Мини-приложение Telegram
+webapp/dist/
+webapp/node_modules/
